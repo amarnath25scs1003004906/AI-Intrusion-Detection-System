@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "keyword": "sqlmap",
+    "action": "alert"
+  },
+  {
+    "id": 2,
+    "keyword": "attack",
+    "action": "block"
+  }
+]
